@@ -1,0 +1,11 @@
+crop_id,name,season,area,expected,actual,price
+C1,Rice,Kharif,5,110,102,2400
+C2,Wheat,Rabi,4,72,76,2500
+C3,Maize,Kharif,3,60,55,2200
+C4,Ragi,Kharif,2,24,22,4800
+C5,Cotton,Kharif,3.5,32,28,7500
+C6,Mustard,Rabi,2.5,18,20,5900
+C7,Chickpea,Rabi,3,24,21,5600
+C8,Watermelon,Zaid,2,200,190,900
+C9,Moong,Zaid,1.5,7,6,8500
+C10,Groundnut,Kharif,2.5,25,27,6700
